@@ -71,14 +71,48 @@
         </div>
       </article>
 
-      <!-- ================== PROJETO 03 — Sistema de Chamados ================== -->
+      <!-- ================== PROJETO 03 — Aura Bank ================== -->
+      <article class="work">
+        <div class="work__thumb">
+          <img src="@/assets/aura-bank.png" alt="Aura Bank" />
+          <span class="work__num mono">03</span>
+        </div>
+        <div class="work__body">
+          <h3 class="work__title">Aura Bank</h3>
+          <p v-if="pt" class="work__desc">
+            Landing page de um banco digital fictício, do design no Figma ao código: cartão 3D que
+            desce com a rolagem e encaixa na seção do cartão, simulador de rendimento e layout responsivo.
+          </p>
+          <p v-else class="work__desc">
+            Landing page for a fictional digital bank, from Figma design to code: a 3D card that follows
+            the scroll and lands in the card section, a savings simulator and a responsive layout.
+          </p>
+          <div class="work__stack">
+            <span class="work__tech mono">Vue.js</span>
+            <span class="work__tech mono">TypeScript</span>
+            <span class="work__tech mono">Tailwind</span>
+            <span class="work__tech mono">Vitest</span>
+          </div>
+          <div class="work__links mono">
+            <a href="https://aura-bank-landing.vercel.app" target="_blank" rel="noopener">
+              <template v-if="pt">Ver site ↗</template>
+              <template v-else>Live site ↗</template>
+            </a>
+            <a href="https://github.com/Cdepaulla/LadingPageAuraBank" target="_blank" rel="noopener">
+              Repositório ↗
+            </a>
+          </div>
+        </div>
+      </article>
+
+      <!-- ================== PROJETO 04 — Sistema de Chamados ================== -->
       <article class="work">
         <div class="work__thumb">
           <span class="work__placeholder mono">
             <template v-if="pt">em andamento</template>
             <template v-else>in progress</template>
           </span>
-          <span class="work__num mono">03</span>
+          <span class="work__num mono">04</span>
         </div>
         <div class="work__body">
           <h3 class="work__title">
