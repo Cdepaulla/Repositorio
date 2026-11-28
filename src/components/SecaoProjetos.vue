@@ -101,6 +101,13 @@
             <a href="https://github.com/Cdepaulla/LadingPageAuraBank" target="_blank" rel="noopener">
               Repositório ↗
             </a>
+            <a
+              href="https://www.figma.com/design/T2ZyfRfNqQ7JdnOfBgP9B2/Untitled?node-id=0-1"
+              target="_blank"
+              rel="noopener"
+            >
+              Figma ↗
+            </a>
           </div>
         </div>
       </article>
